@@ -59,4 +59,4 @@ from  :  25
 
 ## Spark MapReduce Flow Diagram
 
-![Spark MapReduce Diagram](https://github.com/apshaiTerp/CS5542-Labs/blob/master/Lab2/Spark%20Diagram.png)
+![Spark MapReduce Diagram](https://github.com/apshaiTerp/CS5542-Labs/raw/master/Lab2/Spark%20Diagram.png)
