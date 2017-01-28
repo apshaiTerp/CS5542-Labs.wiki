@@ -1,5 +1,7 @@
 # Lab Assignment 2:
 
+Main Folder for Project Submission [here](https://github.com/apshaiTerp/CS5542-Labs/tree/master/Lab2).
+
 ## 1) - Spark Programming
 
 ### Algorithm Overview
