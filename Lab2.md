@@ -23,7 +23,7 @@ This lab requires the use of at least two transformations and two actions.  Summ
 
 ### Execution Results
 
-The full sorted results can be found here.
+The full sorted results can be found [here](https://github.com/apshaiTerp/CS5542-Labs/tree/master/Lab2/SparkTutorial2/wotoutput).
 
 Here is the main output after we cut to the top 25 Results:
 
@@ -59,4 +59,4 @@ from  :  25
 
 ## Spark MapReduce Flow Diagram
 
-Add link here
+![Spark MapReduce Diagram](https://github.com/apshaiTerp/CS5542-Labs/blob/master/Lab2/Spark%20Diagram.png)
