@@ -5,3 +5,6 @@ You should be able to find the required Lab documentation under their respective
 Lab1:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab1](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab1)
 
 Lab2:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab2](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab2)
+
+Lab3:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab3](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab3)
+
