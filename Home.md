@@ -8,3 +8,5 @@ Lab2:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab2](https://github.com/
 
 Lab3:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab3](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab3)
 
+Lab4:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab4](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab4)
+
