@@ -211,3 +211,7 @@ Predicting test image : United States as United States
 
 Process finished with exit code 0
 ```
+
+### Conclusions
+
+Improving the dataset did increase accuracy.   I believe with a larger data set, we'd be able to more accurately predict the correct flag.  I was surprised that adding more data made some previously accurate tests no longer be recognized, even though it improved the overall accuracy.  I also found it interesting that flags with relatively few details were much harder to be recognized.  Without a large number of data points to compare, it makes correct analysis difficult.
