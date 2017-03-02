@@ -12,3 +12,5 @@ Lab4:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab4](https://github.com/
 
 Lab5:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab5](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab5)
 
+Lab6:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab6](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab6)
+
