@@ -16,3 +16,5 @@ Lab6:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab6](https://github.com/
 
 Lab7:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab7](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab7)
 
+Lab8:  [https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab8](https://github.com/apshaiTerp/CS5542-Labs/wiki/Lab8)
+
