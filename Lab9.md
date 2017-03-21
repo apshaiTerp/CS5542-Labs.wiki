@@ -24,13 +24,13 @@ I'm not sure what I did differently, but there weren't as many possible graphs v
 ![](https://raw.githubusercontent.com/apshaiTerp/CS5542-Labs/master/Lab9/doc/graph-run.png)
 
 * Cross Entropy Graph
-![](https://raw.githubusercontent.com/apshaiTerp/CS5542-Labs/master/Lab8/doc/cross_entropy.jpg)
+![](https://raw.githubusercontent.com/apshaiTerp/CS5542-Labs/master/Lab9/doc/cross_entropy.jpg)
 
 * Cross History Graph1
-![](https://raw.githubusercontent.com/apshaiTerp/CS5542-Labs/master/Lab8/doc/cross_hist.jpg)
+![](https://raw.githubusercontent.com/apshaiTerp/CS5542-Labs/master/Lab9/doc/cross_hist.jpg)
 
 * Cross History Graph2
-![](https://raw.githubusercontent.com/apshaiTerp/CS5542-Labs/master/Lab8/doc/cross_hist2.jpg)
+![](https://raw.githubusercontent.com/apshaiTerp/CS5542-Labs/master/Lab9/doc/cross_hist2.jpg)
 
 ## Visual Questioning and Answering System
 
